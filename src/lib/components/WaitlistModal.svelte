@@ -270,10 +270,10 @@
           </form>
 
           <p
-            class="text-xs text-carthigan-charcoal/40 text-center leading-relaxed"
+            class="text-xs text-carthigan-charcoal/70 text-center leading-relaxed"
           >
-            By joining, you agree to receive updates about Carthigan products.
-            No spam, ever.
+            By joining, you agree to receive updates about what you signed up for.
+            See our <a href="https://carthigan.com/privacy" class="underline underline-offset-2">Privacy Policy</a>.
           </p>
         </div>
       {/if}

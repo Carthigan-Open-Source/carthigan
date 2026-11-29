@@ -36,7 +36,7 @@
       </div>
 
       <!-- Navigation Links -->
-      <nav class="flex gap-6 text-sm font-medium text-carthigan-charcoal/70">
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-medium text-carthigan-charcoal/70 md:justify-start">
         <a
           href="https://carthigan.com/studio"
           class="hover:text-carthigan-charcoal transition-colors">Studio</a
@@ -55,6 +55,11 @@
           href="https://carthigan.com/education/assembly-book"
           class="hover:text-carthigan-charcoal transition-colors"
           >Free Book</a
+        >
+        <a
+          href="https://carthigan.com/privacy"
+          class="hover:text-carthigan-charcoal transition-colors"
+          >Privacy Policy</a
         >
       </nav>
     </div>

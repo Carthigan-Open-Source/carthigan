@@ -24,7 +24,7 @@
   </nav>
 
   <!-- Hero Section -->
-  <header class="pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto border-b border-carthigan-charcoal/5">
+  <header class="grid items-center gap-10 px-6 pt-32 pb-12 md:px-12 md:pb-20 lg:grid-cols-2 lg:gap-12 max-w-7xl mx-auto border-b border-carthigan-charcoal/5">
     <div class="space-y-8 animate-fade-in-up">
       <div class="inline-flex items-center gap-3 px-4 py-2 border border-carthigan-charcoal/20 text-carthigan-charcoal/60 text-xs font-mono rounded-full">
         <span>arXiv:2512.001</span>
@@ -32,7 +32,7 @@
         <span>BitNet Architecture</span>
       </div>
       
-      <h1 class="text-5xl sm:text-6xl md:text-8xl font-bold tracking-tighter text-carthigan-charcoal leading-[0.9]">
+      <h1 class="text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-bold tracking-tighter text-carthigan-charcoal leading-[0.9]">
         Intelligence<br/>at the Edge.
       </h1>
       
@@ -46,6 +46,20 @@
         </button>
       </div>
     </div>
+
+    <video
+      class="block aspect-[4/3] w-full max-w-2xl bg-carthigan-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-carthigan-charcoal"
+      aria-label="Close-up of hands soldering a circuit board"
+      poster="/research-circuit-board.webp"
+      preload="none"
+      width="960"
+      height="720"
+      controls
+      muted
+      playsinline
+    >
+      <source src="/research-circuit-board.mp4" type="video/mp4" />
+    </video>
   </header>
 
   <!-- Core Research Areas -->
@@ -195,6 +209,15 @@
       </div>
   </section>
 
+  <p class="mx-auto max-w-7xl px-6 py-4 text-xs text-carthigan-charcoal/70 md:px-12">
+    Research hero footage:
+    <a
+      href="https://www.pexels.com/video/a-person-is-working-on-a-circuit-board-4709394/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="underline underline-offset-2"
+    >cottonbro studio on Pexels</a>.
+  </p>
   <Footer />
 </div>
 

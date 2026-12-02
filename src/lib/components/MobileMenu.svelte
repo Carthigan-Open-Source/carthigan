@@ -50,11 +50,11 @@
 
 <svelte:window onkeydown={handleKeydown} />
 
-<!-- Header/Navigation Bar - floating pill on mobile, right half on desktop -->
+<!-- Header/Navigation Bar - floating pill on mobile, right-aligned on desktop -->
 <header
   class="fixed z-[100] transition-all duration-300
          top-4 left-4 right-4 rounded-full border border-carthigan-charcoal/10 bg-carthigan-cream/90 backdrop-blur-md shadow-lg shadow-carthigan-charcoal/5 px-4 py-2.5
-         md:top-0 md:right-0 md:left-auto md:w-1/2 md:rounded-none md:rounded-bl-2xl md:border-none md:shadow-none md:px-6 md:py-4 md:bg-carthigan-cream/80"
+         md:top-0 md:right-0 md:left-auto md:w-auto md:rounded-none md:rounded-bl-2xl md:border-none md:shadow-none md:px-6 md:py-4 md:bg-carthigan-cream/80"
 >
   <div
     class="max-w-[1400px] mx-auto flex items-center justify-between md:justify-end"
@@ -73,7 +73,12 @@
     </a>
 
     <!-- Desktop Navigation - stays on the right -->
-    <nav class="hidden md:flex items-center gap-8 ml-auto">
+    <nav class="hidden md:flex items-center gap-5 lg:gap-8 ml-auto">
+      <a
+        href="https://carthigan.com/ramesses"
+        class="text-sm text-carthigan-charcoal/70 hover:text-carthigan-charcoal transition-colors"
+        >Ramesses</a
+      >
       <a
         href="/studio"
         class="text-sm text-carthigan-charcoal/70 hover:text-carthigan-charcoal transition-colors"
@@ -132,12 +137,20 @@
 <!-- Mobile Menu Overlay -->
 {#if isOpen}
   <div
-    class="fixed inset-0 z-[90] bg-carthigan-cream md:hidden flex flex-col items-center justify-center px-6"
+    class="fixed inset-0 z-[90] overflow-y-auto bg-carthigan-cream px-6 pb-8 pt-24 md:hidden"
     transition:fade={{ duration: 200 }}
   >
     <nav
-      class="flex flex-col items-center justify-center gap-8 text-center"
+      class="flex min-h-full flex-col items-center justify-center gap-4 text-center"
     >
+      <a
+        href="https://carthigan.com/ramesses"
+        onclick={close}
+        class="text-3xl font-display font-medium text-carthigan-charcoal hover:opacity-60 transition-opacity"
+        in:fly={{ y: 20, duration: 300 }}
+      >
+        Ramesses
+      </a>
       <a
         href="/studio"
         onclick={close}

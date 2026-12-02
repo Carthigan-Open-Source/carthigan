@@ -38,6 +38,11 @@
       <!-- Navigation Links -->
       <nav class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-medium text-carthigan-charcoal/70 md:justify-start">
         <a
+          href="https://carthigan.com/ramesses"
+          class="hover:text-carthigan-charcoal transition-colors"
+          >Ramesses</a
+        >
+        <a
           href="https://carthigan.com/studio"
           class="hover:text-carthigan-charcoal transition-colors">Studio</a
         >

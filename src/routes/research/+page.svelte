@@ -32,7 +32,7 @@
         <span>BitNet Architecture</span>
       </div>
       
-      <h1 class="text-6xl md:text-8xl font-bold tracking-tighter text-carthigan-charcoal leading-[0.9]">
+      <h1 class="text-5xl sm:text-6xl md:text-8xl font-bold tracking-tighter text-carthigan-charcoal leading-[0.9]">
         Intelligence<br/>at the Edge.
       </h1>
       
@@ -87,6 +87,84 @@
       </div>
   </section>
 
+  <section id="open-datasets" aria-labelledby="open-datasets-title" class="scroll-mt-24 border-t border-carthigan-charcoal/10 bg-white/40">
+    <div class="mx-auto max-w-7xl px-6 py-16 md:px-12 md:py-24">
+      <h2 id="open-datasets-title" class="font-display text-4xl font-bold tracking-tight md:text-5xl">
+        Open Datasets &amp; Releases
+      </h2>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-carthigan-charcoal/80">
+        We publish datasets and evaluation tools for Luganda and Kampala Luglish.
+        They support our work on offline assistants like
+        <a href="/ramesses" class="font-semibold underline underline-offset-4">Ramesses</a>.
+      </p>
+
+      <div class="mt-10 grid gap-8 lg:grid-cols-2">
+        <article class="min-w-0 border-t border-carthigan-charcoal/20 pt-6">
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-2">
+            <h3 class="break-words font-display text-2xl font-bold md:text-3xl">Nile-Luganda-Tools</h3>
+            <span class="rounded-full border border-carthigan-charcoal/20 px-2.5 py-1 font-mono text-xs">v1.1</span>
+          </div>
+          <ul aria-label="Nile-Luganda-Tools release details" class="mt-4 flex flex-wrap gap-2 font-mono text-xs">
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">6,068 Examples</li>
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">22 Mobile Tools</li>
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">50/50 Luganda &amp; Luglish</li>
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">Apache 2.0</li>
+          </ul>
+          <p class="mt-5 leading-relaxed text-carthigan-charcoal/80">
+            An open tool-calling dataset and standalone evaluation harness for Luganda (lg) and Kampala
+            Luglish, built for offline mobile assistants like Ramesses. It covers 22 device tools,
+            408 multi-tool chains, 200 clarification turns, 556 no-tool controls, East African Luganda
+            clock normalization (<span lang="lg">ssaawa emu ez'enkya</span> = 07:00), and UGX math.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-x-6">
+            <a href="https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Tools" target="_blank" rel="noopener noreferrer" aria-label="Nile-Luganda-Tools on Hugging Face" class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Hugging Face</a>
+            <a href="https://github.com/Carthigan-Inc/nile-luganda-tools" target="_blank" rel="noopener noreferrer" aria-label="Nile-Luganda-Tools on GitHub" class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">GitHub</a>
+          </div>
+        </article>
+
+        <article class="min-w-0 border-t border-carthigan-charcoal/20 pt-6">
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-2">
+            <h3 class="break-words font-display text-2xl font-bold md:text-3xl">Nile-Luganda-Chat</h3>
+            <span class="rounded-full border border-carthigan-charcoal/20 px-2.5 py-1 font-mono text-xs">v1.1</span>
+          </div>
+          <ul aria-label="Nile-Luganda-Chat release details" class="mt-4 flex flex-wrap gap-2 font-mono text-xs">
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">14,862 Examples</li>
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">10 Categories</li>
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">WAXAL + Kampala Dialogues</li>
+            <li class="rounded-full border border-carthigan-charcoal/20 px-3 py-1">CC-BY-SA-4.0</li>
+          </ul>
+          <p class="mt-5 leading-relaxed text-carthigan-charcoal/80">
+            A conversational, cultural, reasoning, and native-fluency dataset with 6,101 original
+            Carthigan examples: Kampala multi-turn dialogues, Luganda proverbs (<em lang="lg">engero</em>),
+            UGX business math, East African clock problems, Mobile Money SMS summarization, coding
+            help, and writing scenes.
+          </p>
+          <p class="mt-3 leading-relaxed text-carthigan-charcoal/80">
+            It also includes 8,761 native Luganda transcripts derived from Google Research and Makerere
+            University’s WAXAL corpus
+            (<a href="https://huggingface.co/datasets/google/WaxalNLP" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4">google/WaxalNLP</a>,
+            <code>lug_asr</code> and <code>lug_tts</code>).
+          </p>
+          <div class="mt-4 flex flex-wrap gap-x-6">
+            <a href="https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Chat" target="_blank" rel="noopener noreferrer" aria-label="Nile-Luganda-Chat on Hugging Face" class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Hugging Face</a>
+            <a href="https://github.com/Carthigan-Inc/nile-luganda-chat" target="_blank" rel="noopener noreferrer" aria-label="Nile-Luganda-Chat on GitHub" class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">GitHub</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-10 flex flex-wrap items-center justify-between gap-x-8 gap-y-2 border-y border-carthigan-charcoal/20 py-4">
+        <p class="font-mono text-sm font-semibold">20,930 verified Luganda &amp; Kampala Luglish examples</p>
+        <div class="flex flex-wrap gap-x-6">
+          <a href="https://huggingface.co/carthigan-research" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4">Hugging Face Org</a>
+          <a href="https://github.com/Carthigan-Inc" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4">GitHub Org</a>
+        </div>
+      </div>
+      <p class="mt-3 text-sm text-carthigan-charcoal/75">
+        Validation covered dataset structure and splits. Carthigan-generated rows marked for native-speaker review are still pending that review.
+      </p>
+    </div>
+  </section>
+
   <!-- The Lab Visual (Abstract) -->
   <section class="py-24 bg-carthigan-charcoal text-carthigan-cream relative overflow-hidden">
       <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10 grid md:grid-cols-2 gap-12 items-center">
@@ -129,4 +207,3 @@
         animation: fadeInUp 0.8s ease-out forwards;
     }
 </style>
-

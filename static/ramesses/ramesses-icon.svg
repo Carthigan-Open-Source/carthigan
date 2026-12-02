@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <!-- Ramesses 1:1 square icon SVG (rotated 90° clockwise, upper + lower diagonal Ember bars) -->
+  <rect width="1024" height="1024" fill="#FFFFFF" />
+  <g transform="rotate(90 512 512) translate(0, 332)" stroke="#000000" stroke-width="14" stroke-linejoin="miter" stroke-linecap="butt">
+    <!-- Upper group -->
+    <polygon points="29.0,100.0 348.0,100.0 348.0,150.0 45.4,150.0" fill="#FF2400" />
+    <polygon points="58.2,189.0 348.0,189.0 348.0,239.0 74.5,239.0" />
+    <polygon points="87.3,278.0 348.0,278.0 348.0,328.0 103.7,328.0" />
+
+    <!-- Lower group -->
+    <polygon points="676.0,100.0 995.0,100.0 978.6,150.0 676.0,150.0" />
+    <polygon points="676.0,189.0 965.8,189.0 949.5,239.0 676.0,239.0" />
+    <polygon points="676.0,278.0 936.7,278.0 920.3,328.0 676.0,328.0" fill="#FF2400" />
+
+    <!-- Center crossed ribbon -->
+    <polyline points="468.26,109.0 431.0,132.0 431.0,186.0 512.0,136.0" />
+    <polyline points="512.0,82.0 593.0,32.0 593.0,86.0 555.74,109.0" />
+    <polygon points="431.0,32.0 593.0,132.0 593.0,186.0 431.0,86.0" />
+  </g>
+</svg>

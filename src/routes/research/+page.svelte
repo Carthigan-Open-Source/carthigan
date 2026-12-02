@@ -47,19 +47,16 @@
       </div>
     </div>
 
-    <video
-      class="block aspect-[4/3] w-full max-w-2xl bg-carthigan-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-carthigan-charcoal"
-      aria-label="Close-up of hands soldering a circuit board"
-      poster="/research-circuit-board.webp"
-      preload="none"
-      width="960"
-      height="720"
-      controls
-      muted
-      playsinline
-    >
-      <source src="/research-circuit-board.mp4" type="video/mp4" />
-    </video>
+    <img
+      class="block h-auto w-full max-w-2xl"
+      src="/research-electronics-workbench.webp"
+      alt="A Black man assembling a single-board computer at an electronics workbench"
+      width="1200"
+      height="900"
+      fetchpriority="high"
+      data-source="stand-in"
+      data-subject="electronics assembly"
+    />
   </header>
 
   <!-- Core Research Areas -->
@@ -210,13 +207,13 @@
   </section>
 
   <p class="mx-auto max-w-7xl px-6 py-4 text-xs text-carthigan-charcoal/70 md:px-12">
-    Research hero footage:
+    Research photo:
     <a
-      href="https://www.pexels.com/video/a-person-is-working-on-a-circuit-board-4709394/"
+      href="https://www.pexels.com/photo/man-assembling-electronic-circuit-board-indoors-39712866/"
       target="_blank"
       rel="noopener noreferrer"
       class="underline underline-offset-2"
-    >cottonbro studio on Pexels</a>.
+    >Mad Knoxx Deluxe on Pexels</a>.
   </p>
   <Footer />
 </div>

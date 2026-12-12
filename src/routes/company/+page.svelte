@@ -331,7 +331,7 @@
       <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
         <!-- Team avatar previews -->
         <div class="flex -space-x-3">
-          <div class="w-12 h-12 rounded-full border-2 border-carthigan-charcoal overflow-hidden bg-white/20 bg-cover bg-center grayscale" style="background-image: url('/ruth.jpg')"></div>
+          <div class="w-12 h-12 rounded-full border-2 border-carthigan-charcoal overflow-hidden bg-white/20 bg-cover bg-center grayscale" style="background-image: url('/ruth-2026.jpg')"></div>
           <div class="w-12 h-12 rounded-full border-2 border-carthigan-charcoal overflow-hidden bg-white/20 bg-cover bg-center grayscale" style="background-image: url('/eden.jpg')"></div>
           <div class="w-12 h-12 rounded-full border-2 border-carthigan-charcoal overflow-hidden bg-white/20 bg-cover bg-center grayscale" style="background-image: url('/joe.jpg')"></div>
         </div>

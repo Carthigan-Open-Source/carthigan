@@ -40,7 +40,7 @@
       <!-- Ruth -->
       <div class="group space-y-6">
         <div class="aspect-[4/5] bg-carthigan-charcoal/5 overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-700 border border-carthigan-charcoal/10">
-          <div class="w-full h-full bg-cover bg-center" style="background-image: url('/ruth.jpg')"></div>
+          <div class="w-full h-full bg-cover bg-center" style="background-image: url('/ruth-2026.jpg')"></div>
           <div class="absolute inset-0 bg-carthigan-charcoal/10 group-hover:bg-transparent transition-colors"></div>
         </div>
         <div class="space-y-2">

@@ -52,7 +52,7 @@
   <title>{contact.name} | Carthigan</title>
   <meta name="description" content="{contact.name}, {contact.title} at Carthigan. Contact details and background." />
   <meta property="og:title" content="{contact.name} | Carthigan" />
-  <meta property="og:image" content="https://carthigan.com/ruth.jpg" />
+  <meta property="og:image" content="https://carthigan.com/ruth-2026.jpg" />
 </svelte:head>
 
 <div class="bg-carthigan-cream min-h-screen font-sans">
@@ -60,7 +60,7 @@
     <!-- Photo + contact -->
     <section class="grid md:grid-cols-[2fr_3fr] gap-10 md:gap-16 items-start pb-14 border-b border-carthigan-charcoal/10">
       <div class="aspect-[4/5] max-w-xs w-full mx-auto md:mx-0 overflow-hidden border border-carthigan-charcoal/10 bg-carthigan-charcoal/5">
-        <img src="/ruth.jpg" alt={contact.name} class="w-full h-full object-cover" />
+        <img src="/ruth-2026.jpg" alt={contact.name} class="w-full h-full object-cover" />
       </div>
 
       <div class="space-y-8">

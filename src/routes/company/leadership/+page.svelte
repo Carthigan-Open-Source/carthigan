@@ -44,7 +44,7 @@
           <div class="absolute inset-0 bg-carthigan-charcoal/10 group-hover:bg-transparent transition-colors"></div>
         </div>
         <div class="space-y-2">
-          <h3 class="text-3xl font-display font-bold text-carthigan-charcoal">Nabusita Ruth</h3>
+          <h3 class="text-3xl font-display font-bold text-carthigan-charcoal">Nabusiita Ruth</h3>
           <div class="text-sm font-mono text-carthigan-charcoal/50 uppercase tracking-wider">Chief Executive Officer</div>
           <p class="text-sm text-carthigan-charcoal/70 leading-relaxed pt-2">
             Directing strategic operations, corporate governance, and global expansion across sovereign computing initiatives.
